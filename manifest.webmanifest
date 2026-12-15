@@ -1,0 +1,5 @@
+{
+ "name":"Weather Eye","short_name":"Weather Eye","start_url":"./","scope":"./",
+ "display":"standalone","theme_color":"#171f25","background_color":"#10171c",
+ "icons":[{"src":"icon-192.jpg","sizes":"192x192","type":"image/jpeg"},{"src":"icon-512.jpg","sizes":"512x512","type":"image/jpeg"}]
+}
