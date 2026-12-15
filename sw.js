@@ -1,6 +1,6 @@
-const cacheName='weather-eye-shell-1.13-2';
+const cacheName='weather-eye-shell-1.13-3';
 const local=path=>new URL(path,self.registration.scope).href;
-const files=['index.html','manifest.webmanifest','eye-152.png','eye-167.png','eye-180.png','eye-192.png','eye-512.png'].map(local);
+const files=['index.html','install.html','install.webmanifest','golden-eye.png','manifest.webmanifest','eye-152.png','eye-167.png','eye-180.png','eye-192.png','eye-512.png'].map(local);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
  const cache=await caches.open(cacheName);
  await cache.addAll(files.map(url=>new Request(url,{cache:'reload'})));

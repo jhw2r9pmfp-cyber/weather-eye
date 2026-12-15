@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Weather Eye</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="apple-touch-icon" href="https://jhw2r9pmfp-cyber.github.io/weather-eye/golden-eye.png">
+<link rel="icon" type="image/png" href="./golden-eye.png">
+<link rel="manifest" href="./install.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Weather Eye">
+<meta name="theme-color" content="#10171c">
+<script>
+if(navigator.standalone || matchMedia('(display-mode: standalone)').matches) location.replace('./');
+else if('serviceWorker' in navigator) navigator.serviceWorker.register('./sw.js').catch(console.warn);
+</script>
+<style>
+body{background:#10171c;color:#f6e8cd;font:18px/1.55 system-ui;margin:0;display:grid;min-height:100svh;place-items:center}
+main{max-width:26rem;padding:2rem}header{text-align:center}img{border-radius:22%}
+h1{font: bold 2.2rem Georgia;margin:.5rem auto 1.4rem}h1,b,a{color:#e9c581}
+li{padding:.3rem}ol{padding-left:1.3rem}a{display:block;text-align:center;padding:1rem;border-top:1px solid #73603d}
+</style></head><body><main><header><img src="./golden-eye.png" width="132" height="132" alt="Golden eye over waves"><h1>Weather Eye</h1></header>
+<ol><li>In <b>Safari</b>, tap <b>Share</b> and choose <b>Add to Home Screen</b>. Look under <b>More</b> if needed.</li>
+<li>Check for the golden eye in the preview and turn on <b>Open as Web App</b>.</li>
+<li>Tap <b>Add</b>, then open Weather Eye from the Home Screen.</li></ol>
+<a href="./">Open Weather Eye</a></main></body></html>
